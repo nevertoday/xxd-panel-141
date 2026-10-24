@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 141｜Minimal Hand-drawn Lines: reduces a photo to its key subject and redraws it as a minimal hand-drawn line illustration in fineliner, pen or thin marker, with slim, loose, slightly shaky lines of varying weight, searching and broken strokes, light corrections and a touch of naive doodle charm while keeping structure and recognisable features accurate, in black, dark grey or soft dark lines on clean warm white, with at most a few small dabs of colour from the photo, a small subject in very large whitespace and a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-141 or asks for minimal line art, fineliner doodle or single-line style sketches from a photo.",
+  "short_description": "极简手绘线描志：用纤细、略带抖动的手绘细线勾出照片主体，偶尔一点点色，留白极大",
+  "zh-CN": {
+    "name": "极简手绘线描志",
+    "tagline": "用几根纤细、略带抖动的手绘线勾出照片的主体，周围几乎全是留白。",
+    "look": "主体用针管笔、钢笔或细马克笔的线条勾出：线细而松，带一点抖动和粗细变化，允许断线、试探着找形和轻微的重复修正，有一点稚拙涂鸦的趣味，但结构和识别特征要准。没有复杂的内部纹理，也不是机械矢量线。底子是干净的暖白或米白，线条黑、深灰或柔和深色；如果有颜色，只从照片里挑极少一点轻轻点染。主体小，留白极大，配几个字词或短句，语种不限。",
+    "traits": [
+      "极简手绘细线",
+      "试探断续笔触",
+      "微小可识别主体",
+      "稀疏点色",
+      "超大留白"
+    ],
+    "good": [
+      "轮廓有特点、几根线就能认出的主体：一只猫的背影、一把椅子、一个咖啡杯、一个人的侧脸",
+      "姿态简单清楚的人或动物：坐着看书、伸懒腰、回头",
+      "想做成极简海报、卡片或社交头像的照片"
+    ],
+    "poor": [
+      "以颜色、光影或质感取胜的照片：日落、彩色花海、丝绒布料",
+      "需要大量细节才认得出的复杂机械、建筑群或拥挤场景",
+      "想要写实精描、粗黑轮廓、卡通或 3D 效果"
+    ]
+  },
+  "en": {
+    "name": "Minimal Hand-drawn Lines",
+    "tagline": "Traces your photo's subject in a few slim, slightly shaky hand-drawn lines, surrounded almost entirely by white space.",
+    "look": "The subject is drawn in fineliner, pen or thin marker: slim, loose lines with a slight wobble and varying weight, allowing broken strokes, searching lines and small corrections, with a hint of naive doodle charm while the structure and recognisable features stay accurate. There is no busy inner texture and no mechanical vector line. The ground is clean warm white or off-white and the lines are black, dark grey or a soft dark tone; any colour is just a few light dabs taken from the photo. The subject is small in very wide whitespace, with a few words or a short phrase in any language.",
+    "traits": [
+      "Minimal hand-drawn line",
+      "Searching, broken strokes",
+      "Small recognisable subject",
+      "Sparse dabs of colour",
+      "Vast whitespace"
+    ],
+    "good": [
+      "Subjects with a distinctive outline that a few lines can capture: a cat from behind, a chair, a coffee cup, a face in profile",
+      "People or animals in a simple, clear pose: sitting and reading, stretching, looking back",
+      "Photos for a minimal poster, card or social media avatar"
+    ],
+    "poor": [
+      "Photos that rely on colour, light or texture: sunsets, colourful flower fields, velvet fabric",
+      "Complex machines, clusters of buildings or crowded scenes that need lots of detail to read",
+      "Requests for detailed realism, heavy black outlines, cartoon or 3D looks"
+    ]
+  },
+  "ja": {
+    "name": "極簡手描き線画",
+    "tagline": "細く少し揺れる手描きの線を数本だけ使って写真の主役を描き、周りはほとんど余白にします。",
+    "look": "主役はミリペン、ペン、細いマーカーの線で描きます。線は細くゆるやかで、少しの揺れと太さの変化があり、途切れた線、形を探るような線、軽い描き直しも残します。素朴な落書きのような味わいがありつつ、構造と見分けのつく特徴は正確です。中の質感を細かく描き込むことはせず、機械的なベクター線でもありません。下地はきれいな温白か生成りで、線は黒、濃いグレー、柔らかな濃色。色を使う場合も写真から選んだごくわずかな色を軽く置くだけです。主役は小さく余白はとても大きく、単語か短い一言を添えます。言語は自由です。",
+    "traits": [
+      "ミニマルな手描きの細線",
+      "探るような途切れ線",
+      "小さくても見分けのつく主役",
+      "まばらな差し色",
+      "とても大きな余白"
+    ],
+    "good": [
+      "数本の線でわかる特徴的な輪郭の主役：猫の後ろ姿、椅子、コーヒーカップ、人の横顔",
+      "ポーズがシンプルではっきりした人や動物：座って本を読む、伸びをする、振り返る",
+      "ミニマルなポスター、カード、SNS のアイコンにしたい写真"
+    ],
+    "poor": [
+      "色、光、質感が魅力の写真：夕焼け、色とりどりの花畑、ベルベットの布",
+      "細部がたくさんないと伝わらない複雑な機械、建物群、混雑した場面",
+      "緻密な写実、太い黒の輪郭、アニメ調、3D を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "미니멀 손그림 선묘",
+    "tagline": "가늘고 살짝 떨리는 손그림 선 몇 개로 사진의 주인공을 그리고 주변은 거의 여백으로 둡니다.",
+    "look": "주인공을 피그먼트 라이너, 펜, 가는 마커 선으로 그립니다. 선은 가늘고 느슨하며 약간의 떨림과 굵기 변화가 있고, 끊긴 선, 형태를 더듬어 찾는 선, 가벼운 고침도 남깁니다. 서툰 낙서 같은 재미가 조금 있지만 구조와 알아볼 수 있는 특징은 정확합니다. 안쪽 질감을 복잡하게 그리지 않고 기계적인 벡터 선도 아닙니다. 바탕은 깨끗한 따뜻한 흰색이나 미색, 선은 검정, 짙은 회색, 부드러운 어두운 색이며, 색을 쓰더라도 사진에서 고른 아주 적은 색을 가볍게 찍는 정도입니다. 주인공은 작고 여백은 아주 넓으며, 단어나 짧은 문장을 언어 제한 없이 곁들입니다.",
+    "traits": [
+      "미니멀 손그림 가는 선",
+      "더듬는 듯한 끊긴 선",
+      "작아도 알아보는 주인공",
+      "드문 포인트 색",
+      "아주 넓은 여백"
+    ],
+    "good": [
+      "선 몇 개로 알아볼 수 있는 특징적인 윤곽의 주인공: 고양이 뒷모습, 의자, 커피잔, 사람의 옆얼굴",
+      "자세가 단순하고 분명한 사람이나 동물: 앉아서 책 읽기, 기지개, 뒤돌아보기",
+      "미니멀 포스터, 카드, SNS 프로필 사진으로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "색, 빛, 질감이 매력인 사진: 노을, 알록달록한 꽃밭, 벨벳 천",
+      "세부가 많아야 알아볼 수 있는 복잡한 기계, 건물군, 붐비는 장면",
+      "정밀한 사실화, 굵은 검은 윤곽, 만화풍, 3D를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "خطوط يدوية بسيطة",
+    "tagline": "يرسم العنصر الرئيسي في صورتك ببضعة خطوط يدوية رفيعة مرتعشة قليلاً، ويحيط به فراغ شبه كامل.",
+    "look": "يُرسم العنصر بقلم رفيع أو قلم حبر أو قلم تحديد دقيق: خطوط رفيعة فضفاضة فيها ارتعاش خفيف وتفاوت في السماكة، مع السماح بالخطوط المتقطعة والخطوط الباحثة عن الشكل والتصحيحات الصغيرة، وفيها شيء من طرافة الخربشة العفوية، مع بقاء البنية والملامح المميزة دقيقة. لا ملمس داخلي مزدحم ولا خطوط متجهية آلية. الأرضية بيضاء دافئة أو كريمية نظيفة، والخطوط سوداء أو رمادية داكنة أو بلون داكن ناعم؛ وأي لون لا يتجاوز لمسات خفيفة قليلة مأخوذة من الصورة. العنصر صغير في فراغ واسع جداً، مع كلمات قليلة أو عبارة قصيرة بأي لغة.",
+    "traits": [
+      "خط يدوي بسيط",
+      "ضربات باحثة متقطعة",
+      "عنصر صغير معروف",
+      "لمسات لون متفرقة",
+      "فراغ واسع جداً"
+    ],
+    "good": [
+      "عناصر بخط خارجي مميز تكفيه بضعة خطوط: قطة من الخلف، كرسي، فنجان قهوة، وجه من الجانب",
+      "أشخاص أو حيوانات بوضعية بسيطة واضحة: الجلوس للقراءة، التمطّي، الالتفات",
+      "صور لملصق بسيط أو بطاقة أو صورة شخصية لوسائل التواصل"
+    ],
+    "poor": [
+      "صور تعتمد على اللون أو الضوء أو الملمس: الغروب، حقول الزهور الملوّنة، قماش المخمل",
+      "آلات معقدة أو مجموعات مبانٍ أو مشاهد مزدحمة تحتاج إلى تفاصيل كثيرة لتُفهم",
+      "طلب واقعية دقيقة أو خطوط خارجية سوداء سميكة أو مظهر كرتوني أو ثلاثي الأبعاد"
+    ]
+  }
+}
