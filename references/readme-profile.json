@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 141｜Minimal Hand-drawn Lines: reduces a photo to its key subject and redraws it as a minimal hand-drawn line illustration in fineliner, pen or thin marker, with slim, loose, slightly shaky lines of varying weight, searching and broken strokes, light corrections and a touch of naive doodle charm while keeping structure and recognisable features accurate, in black, dark grey or soft dark lines on clean warm white, with at most a few small dabs of colour from the photo, a small subject in very large whitespace and a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-141 or asks for minimal line art, fineliner doodle or single-line style sketches from a photo.",
-  "short_description": "极简手绘线描志：用纤细、略带抖动的手绘细线勾出照片主体，偶尔一点点色，留白极大",
+  "short_description": "微颤细黑线·局部淡彩点染·素白信封：用纤细、略带抖动的手绘细线勾出照片主体，偶尔一点点色，留白极大",
   "zh-CN": {
-    "name": "极简手绘线描志",
+    "name": "微颤细黑线·局部淡彩点染·素白信封",
+    "old_name": "极简手绘线描志",
+    "open": "浓重的光影和背景全褪掉了，只剩一张素白纸。细黑线勾出轮廓，偶尔轻点原色，留白里再落几行短句。",
+    "points": [
+      {
+        "title": "满天橘红退成一根线",
+        "text": "夕阳越野车那张，人正插兜站在坡上看落日，车停在右边。晚霞化作橙线和半轮太阳，车门扫了浅黄，车轮带黑排线。红云换成纸白，画面敞开了，人车隔着橙日相对，原景依然认得出。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "挂墙的包落地了",
+        "text": "挂墙皮包那张，深棕印花换成了细碎斜线。包底左侧扫出一片投影，白玫瑰也从长椅挪到了包边。就凭这道贴地阴影，悬在墙上的陈列包，成了立在平地的随身包。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "写线描提示词总爱要求线条干净工整，画出来反倒僵硬。改法是允许断线、微颤，再留点反复找形的线。上色只取原图极少量色彩轻点，不铺大块色，手绘感就活了。",
+    "trick_prompt": "暖白纸底针管笔线描，只勾主体轮廓并大片留白；线条纤细微颤，允许断线和反复找形的线，仅局部淡彩点染，旁配少量手写短句。",
+    "when": "背景太杂或光线偏暗的照片：满桌茶具、逆光里的车、挂在墙上的包。",
     "tagline": "用几根纤细、略带抖动的手绘线勾出照片的主体，周围几乎全是留白。",
     "look": "主体用针管笔、钢笔或细马克笔的线条勾出：线细而松，带一点抖动和粗细变化，允许断线、试探着找形和轻微的重复修正，有一点稚拙涂鸦的趣味，但结构和识别特征要准。没有复杂的内部纹理，也不是机械矢量线。底子是干净的暖白或米白，线条黑、深灰或柔和深色；如果有颜色，只从照片里挑极少一点轻轻点染。主体小，留白极大，配几个字词或短句，语种不限。",
     "traits": [
