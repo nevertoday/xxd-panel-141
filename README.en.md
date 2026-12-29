@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 141｜Minimal Hand-drawn Lines
+# XXD Panel 141｜Fine Wavering Black Lines · Selective Tinting · White Envelope
 
 **Traces your photo's subject in a few slim, slightly shaky hand-drawn lines, surrounded almost entirely by white space.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The heavy shadows and busy backgrounds have faded away, leaving a sheet of plain white paper. Fine black lines sketch the shapes; a touch of the original colour appears here and there, and a few short lines of text sit in the open space.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="The orange sky becomes a single line"><br><strong>The orange sky becomes a single line</strong><br>In the sunset scene with the off-roader, the person stands on the slope with hands in their pockets, watching the sunset, while the vehicle is parked on the right. The evening sky is reduced to an orange line and a half sun; a pale yellow wash marks the door, and black cross-hatching picks out the wheels. The red clouds give way to white paper, opening up the scene. The person and vehicle face each other across the orange sun, so the original setting remains recognisable.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="The wall-hung bag comes down to earth"><br><strong>The wall-hung bag comes down to earth</strong><br>In the wall-hung handbag scene, the dark brown pattern becomes fine, scattered diagonal lines. A patch of shadow falls to the lower left of the bag, and the white roses have moved from the bench to its edge. That grounded shadow alone makes the display bag hanging on the wall look like an everyday handbag standing on the ground.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When writing line-drawing prompts, it is tempting to ask for clean, even lines, but the result can feel stiff. Allow a slight wobble, broken lines, and a few searching strokes that revisit the shape. Use only tiny touches of the original colours, with no large areas of fill, and the drawing feels more hand-drawn.
+
+Copy this line:
+
+> Fine-liner drawing on warm white paper; outline only the main subject and leave plenty of open space. Use fine, slightly wavering lines, with some broken lines and searching strokes. Add selective tinting only in a few small areas, with a few short handwritten phrases beside it.
+
+**When to use it:** Photos with cluttered backgrounds or dim light: a table covered with tea ware, a vehicle seen against the light, or a bag hanging on a wall.
+
+**Formerly:** Minimal Hand-drawn Lines<br>**Keywords:** Minimal hand-drawn line · Searching, broken strokes · Small recognisable subject · Sparse dabs of colour · Vast whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 141 prompt.
 
-- **What it looks like:** The subject is drawn in fineliner, pen or thin marker: slim, loose lines with a slight wobble and varying weight, allowing broken strokes, searching lines and small corrections, with a hint of naive doodle charm while the structure and recognisable features stay accurate. There is no busy inner texture and no mechanical vector line. The ground is clean warm white or off-white and the lines are black, dark grey or a soft dark tone; any colour is just a few light dabs taken from the photo. The subject is small in very wide whitespace, with a few words or a short phrase in any language.
-- **Keywords:** Minimal hand-drawn line · Searching, broken strokes · Small recognisable subject · Sparse dabs of colour · Vast whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

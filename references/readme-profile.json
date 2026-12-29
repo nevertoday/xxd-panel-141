@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 141｜Minimal Hand-drawn Lines: reduces a photo to its key subject and redraws it as a minimal hand-drawn line illustration in fineliner, pen or thin marker, with slim, loose, slightly shaky lines of varying weight, searching and broken strokes, light corrections and a touch of naive doodle charm while keeping structure and recognisable features accurate, in black, dark grey or soft dark lines on clean warm white, with at most a few small dabs of colour from the photo, a small subject in very large whitespace and a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-141 or asks for minimal line art, fineliner doodle or single-line style sketches from a photo.",
+  "skill_description": "XXD Panel 141｜Fine Wavering Black Lines · Selective Tinting · White Envelope: reduces a photo to its key subject and redraws it as a minimal hand-drawn line illustration in fineliner, pen or thin marker, with slim, loose, slightly shaky lines of varying weight, searching and broken strokes, light corrections and a touch of naive doodle charm while keeping structure and recognisable features accurate, in black, dark grey or soft dark lines on clean warm white, with at most a few small dabs of colour from the photo, a small subject in very large whitespace and a few words in any language. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-141 or asks for minimal line art, fineliner doodle or single-line style sketches from a photo. Formerly Minimal Hand-drawn Lines.",
   "short_description": "微颤细黑线·局部淡彩点染·素白信封：用纤细、略带抖动的手绘细线勾出照片主体，偶尔一点点色，留白极大",
   "zh-CN": {
     "name": "微颤细黑线·局部淡彩点染·素白信封",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Minimal Hand-drawn Lines",
+    "name": "Fine Wavering Black Lines · Selective Tinting · White Envelope",
+    "old_name": "Minimal Hand-drawn Lines",
+    "open": "The heavy shadows and busy backgrounds have faded away, leaving a sheet of plain white paper. Fine black lines sketch the shapes; a touch of the original colour appears here and there, and a few short lines of text sit in the open space.",
+    "points": [
+      {
+        "title": "The orange sky becomes a single line",
+        "text": "In the sunset scene with the off-roader, the person stands on the slope with hands in their pockets, watching the sunset, while the vehicle is parked on the right. The evening sky is reduced to an orange line and a half sun; a pale yellow wash marks the door, and black cross-hatching picks out the wheels. The red clouds give way to white paper, opening up the scene. The person and vehicle face each other across the orange sun, so the original setting remains recognisable.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "The wall-hung bag comes down to earth",
+        "text": "In the wall-hung handbag scene, the dark brown pattern becomes fine, scattered diagonal lines. A patch of shadow falls to the lower left of the bag, and the white roses have moved from the bench to its edge. That grounded shadow alone makes the display bag hanging on the wall look like an everyday handbag standing on the ground.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "When writing line-drawing prompts, it is tempting to ask for clean, even lines, but the result can feel stiff. Allow a slight wobble, broken lines, and a few searching strokes that revisit the shape. Use only tiny touches of the original colours, with no large areas of fill, and the drawing feels more hand-drawn.",
+    "trick_prompt": "Fine-liner drawing on warm white paper; outline only the main subject and leave plenty of open space. Use fine, slightly wavering lines, with some broken lines and searching strokes. Add selective tinting only in a few small areas, with a few short handwritten phrases beside it.",
+    "when": "Photos with cluttered backgrounds or dim light: a table covered with tea ware, a vehicle seen against the light, or a bag hanging on a wall.",
     "tagline": "Traces your photo's subject in a few slim, slightly shaky hand-drawn lines, surrounded almost entirely by white space.",
     "look": "The subject is drawn in fineliner, pen or thin marker: slim, loose lines with a slight wobble and varying weight, allowing broken strokes, searching lines and small corrections, with a hint of naive doodle charm while the structure and recognisable features stay accurate. There is no busy inner texture and no mechanical vector line. The ground is clean warm white or off-white and the lines are black, dark grey or a soft dark tone; any colour is just a few light dabs taken from the photo. The subject is small in very wide whitespace, with a few words or a short phrase in any language.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "極簡手描き線画",
-    "tagline": "細く少し揺れる手描きの線を数本だけ使って写真の主役を描き、周りはほとんど余白にします。",
+    "name": "揺れる黒い細線・部分的な淡彩・素白の封筒",
+    "old_name": "極簡手描き線画",
+    "open": "強い光と影、背景をすっと取り去ると、残るのは白い紙だけです。細い黒線で輪郭を描き、ところどころに元の色を淡くのせます。余白には短い言葉を添えます。",
+    "points": [
+      {
+        "title": "橙の夕焼けが1本の線に",
+        "text": "夕日の下のオフロード車の絵では、人がポケットに手を入れて坂に立ち、沈む夕日を眺めています。車は右側です。夕焼けは橙色の線と半円の太陽になり、車のドアには淡い黄色、タイヤには黒いハッチングが入りました。赤い雲が消えて紙の白が広がり、画面がすっと開けています。人と車は橙色の太陽を挟んで向かい合い、元の風景だとちゃんと分かります。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "壁のバッグが地面に",
+        "text": "壁に掛かったバッグの絵では、濃い茶色の模様が細かな斜線に置き換わっています。バッグの左下には影がさっと入り、白いバラもベンチの上からバッグのそばへ移っています。この地面に沿う影のおかげで、壁に掛けて飾られたバッグが、平らな地面に立つ、普段使いのバッグになりました。",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "線画のプロンプトでは、線をきれいに整えるよう頼みがちです。けれど、それだと絵がかえって硬くなります。線を少し震わせ、途切れや形を探る重ね線も許してみてください。色は元の写真からほんの少しだけ拾い、部分的に淡くのせるのがコツです。手で描いた感じが生きてきます。",
+    "trick_prompt": "温かみのある白い紙に製図ペンで描く線画。主役の輪郭だけを描き、余白を大きく残す。線は細く少し震え、途切れや形を探る重ね線も許す。部分着彩はごく控えめにし、大きな面には塗らない。そばに手書きの短い言葉を少し添える。",
+    "when": "背景がごちゃついている写真や、光が暗めの写真に向いています。茶器が並ぶテーブル、逆光の車、壁に掛かったバッグなどです。",
+    "tagline": "写真の主役を、細く少し揺れる手描きの線で数本だけ描き、周りにはほとんど余白を残します。",
     "look": "主役はミリペン、ペン、細いマーカーの線で描きます。線は細くゆるやかで、少しの揺れと太さの変化があり、途切れた線、形を探るような線、軽い描き直しも残します。素朴な落書きのような味わいがありつつ、構造と見分けのつく特徴は正確です。中の質感を細かく描き込むことはせず、機械的なベクター線でもありません。下地はきれいな温白か生成りで、線は黒、濃いグレー、柔らかな濃色。色を使う場合も写真から選んだごくわずかな色を軽く置くだけです。主役は小さく余白はとても大きく、単語か短い一言を添えます。言語は自由です。",
     "traits": [
       "ミニマルな手描きの細線",
-      "探るような途切れ線",
-      "小さくても見分けのつく主役",
+      "形を探るような、途切れがちな線",
+      "小さくても見分けやすい主役",
       "まばらな差し色",
-      "とても大きな余白"
+      "広々とした余白"
     ],
     "good": [
       "数本の線でわかる特徴的な輪郭の主役：猫の後ろ姿、椅子、コーヒーカップ、人の横顔",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "미니멀 손그림 선묘",
-    "tagline": "가늘고 살짝 떨리는 손그림 선 몇 개로 사진의 주인공을 그리고 주변은 거의 여백으로 둡니다.",
+    "name": "가는 검은 떨림선 · 부분 포인트 채색 · 새하얀 봉투",
+    "old_name": "미니멀 손그림 선묘",
+    "open": "짙은 명암과 배경을 걷어내고 무지 종이 한 장만 남겨요. 가는 검은 선으로 윤곽을 잡고, 원래 색을 조금만 찍은 뒤 여백에 짧은 문장을 몇 줄 놓아요.",
+    "points": [
+      {
+        "title": "주황빛 노을이 선 하나로",
+        "text": "저녁노을 속 오프로드 차량 그림이에요. 사람이 주머니에 손을 넣고 언덕에 서서 해넘이를 보고, 차는 오른쪽에 멈춰 있어요. 노을은 주황색 선과 지평선에 걸린 반원형 해로 바뀌고, 차 문에는 연한 노랑을 살짝 칠했어요. 바퀴에는 검은 교차 해칭이 들어갔어요. 붉은 구름이 종이의 흰 여백으로 바뀌어 화면이 탁 트였지만, 주황빛 해를 사이에 둔 사람과 차의 모습에서 원래 풍경을 알아볼 수 있어요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "벽에 걸린 가방이 바닥으로",
+        "text": "벽에 걸린 가죽 가방 그림이에요. 짙은 갈색 무늬는 잘게 그은 사선으로 바뀌었어요. 가방 왼쪽 아래에 그림자가 살짝 드리워지고, 흰 장미도 벤치에서 가방 곁으로 옮겨 왔어요. 바닥에 닿은 듯한 그림자 덕분에 벽에 걸린 전시용 가방이 평지에 세워 둔 휴대용 가방처럼 보여요.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "선화 프롬프트에 선을 깔끔하고 반듯하게 그리라고만 하면 결과가 오히려 딱딱해져요. 선을 조금 떨리게 하고 중간중간 끊거나 형태를 찾아가는 선을 겹쳐도 좋다고 해보세요. 색은 원본에서 아주 조금만 골라 부분 포인트 채색으로 가볍게 얹고 넓은 면은 채우지 않으면 손으로 그린 느낌이 살아나요.",
+    "trick_prompt": "웜화이트 종이 바탕의 라이너 펜 선화, 주제의 윤곽만 그리고 여백을 넓게 남김; 가는 선은 약간 떨리며 끊긴 선과 형태를 찾아가는 선을 허용, 부분 포인트 채색만 사용, 곁에 손글씨 짧은 문장 몇 개",
+    "when": "배경이 복잡하거나 빛이 어두운 사진에 잘 맞아요. 탁자에 가득한 다기, 역광 속 자동차, 벽에 걸린 가방 같은 사진이요.",
+    "tagline": "가늘고 살짝 떨리는 손그림 선 몇 가닥으로 사진 속 주제를 그려내고, 주변은 거의 온통 여백으로 남겨요.",
     "look": "주인공을 피그먼트 라이너, 펜, 가는 마커 선으로 그립니다. 선은 가늘고 느슨하며 약간의 떨림과 굵기 변화가 있고, 끊긴 선, 형태를 더듬어 찾는 선, 가벼운 고침도 남깁니다. 서툰 낙서 같은 재미가 조금 있지만 구조와 알아볼 수 있는 특징은 정확합니다. 안쪽 질감을 복잡하게 그리지 않고 기계적인 벡터 선도 아닙니다. 바탕은 깨끗한 따뜻한 흰색이나 미색, 선은 검정, 짙은 회색, 부드러운 어두운 색이며, 색을 쓰더라도 사진에서 고른 아주 적은 색을 가볍게 찍는 정도입니다. 주인공은 작고 여백은 아주 넓으며, 단어나 짧은 문장을 언어 제한 없이 곁들입니다.",
     "traits": [
-      "미니멀 손그림 가는 선",
-      "더듬는 듯한 끊긴 선",
-      "작아도 알아보는 주인공",
-      "드문 포인트 색",
-      "아주 넓은 여백"
+      "미니멀한 손그림 가는 선",
+      "탐색하듯 끊기는 선",
+      "작지만 알아볼 수 있는 주제",
+      "드문드문 찍은 색점",
+      "넓게 남긴 여백"
     ],
     "good": [
       "선 몇 개로 알아볼 수 있는 특징적인 윤곽의 주인공: 고양이 뒷모습, 의자, 커피잔, 사람의 옆얼굴",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "خطوط يدوية بسيطة",
-    "tagline": "يرسم العنصر الرئيسي في صورتك ببضعة خطوط يدوية رفيعة مرتعشة قليلاً، ويحيط به فراغ شبه كامل.",
+    "name": "خطوط سوداء مرتجفة · تلوين جزئي بلمسات لونية · ظرف أبيض بسيط",
+    "old_name": "خطوط يدوية بسيطة",
+    "open": "اختفى الضوء والظل القويان والخلفية، ولم يبقَ سوى ورق أبيض بسيط. ترسم الخطوط السوداء الرفيعة الحدود، وتضيف لمسات قليلة من اللون الأصلي، ثم تستقر بضع عبارات قصيرة في الفراغ.",
+    "points": [
+      {
+        "title": "تحوّل وهج الغروب إلى خط",
+        "text": "في صورة سيارة الطرق الوعرة عند الغروب، يقف الشخص ويداه في جيبيه على المنحدر وينظر إلى الشمس الغاربة، والسيارة متوقفة إلى اليمين. صار الشفق خطاً برتقالياً ونصف قرص من الشمس، ولم يُلوّن من باب السيارة إلا القليل بالأصفر الفاتح، بينما ظهرت على العجلات خطوط تهشير سوداء. تحولت السحب الحمراء إلى بياض الورق، فانفتح المشهد؛ وما زال المشهد قابلاً للتعرّف، والشخص والسيارة يتواجهان عبر الشمس البرتقالية.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "الحقيبة المعلّقة صارت على الأرض",
+        "text": "في صورة الحقيبة المعلّقة على الحائط، تحولت طبعتها البنية الداكنة إلى خطوط مائلة دقيقة ومتفرقة. ظهر ظل على الورق إلى يسار أسفل الحقيبة، وانتقلت الورود البيضاء من المقعد إلى جوارها. بهذا الظل الملامس للأرض، تحولت الحقيبة المعروضة على الحائط إلى حقيبة شخصية تقف على أرض مستوية.",
+        "sample": "sample-10.png"
+      }
+    ],
+    "trick": "عند كتابة تلميح لرسم خطي، نطلب غالباً خطوطاً نظيفة ومنتظمة، فتبدو النتيجة جامدة. اسمح بانقطاع الخطوط وارتجافها قليلاً، واترك بعض الخطوط التي تبحث عن الشكل وتعيد رسمه. فيبقى للرسم إحساس اليد، وتعمل لمسات اللون القليلة المأخوذة من الصورة الأصلية من دون مساحات لونية كبيرة.",
+    "trick_prompt": "رسم خطي بقلم تقني على ورق أبيض دافئ؛ ارسم حدود الموضوع فقط واترك مساحات واسعة فارغة. اجعل الخطوط رفيعة ومرتجفة قليلاً، مع السماح بانقطاعها ووجود خطوط تبحث عن الشكل وتعيد رسمه. أضف تلويناً جزئياً بلمسات لونية خفيفة، وضع بجانب الرسم بضع عبارات قصيرة مكتوبة باليد.",
+    "when": "للصور ذات الخلفية المزدحمة أو الإضاءة الخافتة: طقم شاي على طاولة ممتلئة، سيارة في مواجهة الضوء، أو حقيبة معلّقة على الحائط.",
+    "tagline": "يرسم موضوع الصورة ببضعة خطوط يدوية رفيعة ومرتجفة قليلاً، ويكاد البياض يحيط به من كل جانب.",
     "look": "يُرسم العنصر بقلم رفيع أو قلم حبر أو قلم تحديد دقيق: خطوط رفيعة فضفاضة فيها ارتعاش خفيف وتفاوت في السماكة، مع السماح بالخطوط المتقطعة والخطوط الباحثة عن الشكل والتصحيحات الصغيرة، وفيها شيء من طرافة الخربشة العفوية، مع بقاء البنية والملامح المميزة دقيقة. لا ملمس داخلي مزدحم ولا خطوط متجهية آلية. الأرضية بيضاء دافئة أو كريمية نظيفة، والخطوط سوداء أو رمادية داكنة أو بلون داكن ناعم؛ وأي لون لا يتجاوز لمسات خفيفة قليلة مأخوذة من الصورة. العنصر صغير في فراغ واسع جداً، مع كلمات قليلة أو عبارة قصيرة بأي لغة.",
     "traits": [
-      "خط يدوي بسيط",
-      "ضربات باحثة متقطعة",
-      "عنصر صغير معروف",
-      "لمسات لون متفرقة",
-      "فراغ واسع جداً"
+      "خطوط يدوية دقيقة وبسيطة",
+      "ضربات قلم متقطعة ومترددة",
+      "موضوع صغير يسهل تمييزه",
+      "لمسات لونية قليلة",
+      "مساحة بيضاء واسعة"
     ],
     "good": [
       "عناصر بخط خارجي مميز تكفيه بضعة خطوط: قطة من الخلف، كرسي، فنجان قهوة، وجه من الجانب",
